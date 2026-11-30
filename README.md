@@ -1,7 +1,7 @@
 # dlib-models
 This repository contains trained models created by me (Davis King).  They are provided as part of the dlib example programs, which are intended to be educational documents that explain how to use various parts of the dlib library.  As far as I am concerned, anyone can do whatever they want with these model files as I've released them into the public domain.  Details describing how each model was created are summarized below. 
-
-## dlib_face_recognition_resnet_model_v1.dat.bz2
+**我正在学习出++--**
+# dlib_face_recognition_resnet_model_v1.dat.bz2
   
 This model is a ResNet network with 29 conv layers.  It's essentially a version of the ResNet-34 network from the paper Deep Residual Learning for Image Recognition by He, Zhang, Ren, and Sun with a few layers removed and the number of filters per layer reduced by half.  
 
